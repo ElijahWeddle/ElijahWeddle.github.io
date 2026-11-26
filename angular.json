@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "projects": {
+    "portfolio": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.json",
+            "styles": [
+              "src/styles.css"
+            ],
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "assets",
+                "output": "assets"
+              },
+              {
+                "glob": "**/*",
+                "input": "spaceframe-optimization",
+                "output": "spaceframe-optimization"
+              },
+              {
+                "glob": "**/*",
+                "input": "senior-design",
+                "output": "senior-design"
+              },
+              {
+                "glob": "**/*",
+                "input": "color-by-number",
+                "output": "color-by-number"
+              },
+              {
+                "glob": "**/*",
+                "input": "military",
+                "output": "military"
+              },
+              {
+                "glob": "favicon.svg",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "boeing.png",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "style.css",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "google*.html",
+                "input": ".",
+                "output": "/"
+              }
+            ],
+            "outputPath": "dist/portfolio"
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "portfolio:build"
+          }
+        }
+      }
+    }
+  }
+}
