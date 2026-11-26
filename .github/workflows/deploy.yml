@@ -24,6 +24,11 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+      - name: Verify Angular deployment output
+        run: |
+          test -f dist/portfolio/browser/index.html
+          grep -q "<app-root>" dist/portfolio/browser/index.html
+          touch dist/portfolio/browser/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
