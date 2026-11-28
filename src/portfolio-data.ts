@@ -1,0 +1,16 @@
+// Edit this file to update the portfolio content. Angular renders these arrays into cards.
+export const experience = [
+  { organization: 'Boeing', focus: 'Aerospace engineering', summary: 'Experience in aerospace engineering environments where documentation, reliability, and cross-functional coordination matter.', href: '', linkLabel: '' },
+  { organization: 'Bastian Solutions', focus: 'Industrial automation', summary: 'Automation-minded engineering, system integration, and practical industrial problem solving.', href: '', linkLabel: '' },
+  { organization: 'Weigmann Associates', focus: 'Engineered building systems', summary: 'Coordination-heavy technical work connected to engineered building systems and project execution.', href: '', linkLabel: '' },
+  { organization: 'Amsted Rail', focus: 'Manufacturing', summary: 'Industrial experience shaped by reliability, process awareness, and heavy-equipment operating constraints.', href: '', linkLabel: '' },
+  { organization: 'Military service', focus: 'Leadership & execution', summary: 'Leadership, accountability, careful preparation, and clear communication under real operating constraints.', href: 'military/', linkLabel: 'Explore my military background' }
+];
+
+export const projects = [
+    {title:'Spaceframe topology optimization', category:'Simulation', label:'COMPUTATIONAL DESIGN', description:'An optimization program that generates a 2D truss for fixed supports and loads, minimizing mass within structural requirements.', image:'spaceframe-optimization/assets/optimized-bridge.png', alt:'Optimized bridge truss showing supports and loads', tags:['Python','PyTorch','Matplotlib'], href:'spaceframe-optimization/', linkLabel:'Explore the project'},
+    {title:'Composite curing autoclave', category:'Automation', label:'SENIOR DESIGN', description:'A hands-on capstone bringing together a composite curing autoclave, an Arduino Mega, and a touchscreen control interface.', image:'senior-design/assets/cover.jpg', alt:'Senior design autoclave project', tags:['Arduino','HMI','Actuation'], href:'senior-design/', linkLabel:'Explore the project'},
+    {title:'Autonomous indoor navigation', category:'Robotics', label:'WASHU ROBOTICS CLUB', description:'Robotics club involvement in a quadcopter project exploring indoor navigation through visual SLAM and pathfinding.', image:'assets/projects/washu-robotics-drone.jpg', alt:'WashU Robotics drone project', tags:['Visual SLAM','Pathfinding','Robotics'], href:'https://washurobotics.com/Projects/drone', linkLabel:'Visit the club project'},
+    {title:'Color-by-number converter', category:'Web tools', label:'HACKATHON PROJECT', description:'A team-built web app concept that turns uploaded images into cartoonized, color-by-number artwork.', image:'color-by-number/assets/preview.png', alt:'Color-by-number image converter preview', tags:['JavaScript','Image processing','UI design'], href:'color-by-number/', linkLabel:'Try the app'},
+    {title:'Mars rover prototype', category:'Robotics', label:'HARDWARE & SOFTWARE INTEGRATION', description:'A GPS-navigated rover integrating ArduPilot, distance scanners, a Raspberry Pi, and Arduino environmental sensing.', image:'assets/rover.jpg', alt:'Mars rover prototype on a workbench', tags:['ArduPilot','Raspberry Pi','Arduino'], href:'', linkLabel:''}
+  ];
