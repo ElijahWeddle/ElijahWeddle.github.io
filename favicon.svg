@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#05070a"/>
-  <path d="M18 46V18h29v7H26v4h18v7H26v4h22v6H18z" fill="#ffffff"/>
-  <path d="M12 12h40v8H12z" fill="#006fc9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">EW — Elijah Weddle</title>
+  <rect width="64" height="64" rx="12" fill="#14624d"/>
+  <g fill="#fafbfc">
+    <path d="M9 19h18v5H15v5h10v5H15v6h12v5H9z"/>
+    <path d="M29 19h6l3 17 4-17h5l4 17 3-17h6l-6 26h-6l-4-16-4 16h-6z"/>
+  </g>
 </svg>
