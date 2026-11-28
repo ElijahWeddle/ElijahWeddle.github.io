@@ -1,10 +1,10 @@
 // Edit this file to update the portfolio content. Angular renders these arrays into cards.
 export const experience = [
-  { organization: 'Boeing', focus: 'Aerospace engineering', summary: 'Experience in aerospace engineering environments where documentation, reliability, and cross-functional coordination matter.', href: '', linkLabel: '' },
-  { organization: 'Bastian Solutions', focus: 'Industrial automation', summary: 'Automation-minded engineering, system integration, and practical industrial problem solving.', href: '', linkLabel: '' },
-  { organization: 'Weigmann Associates', focus: 'Engineered building systems', summary: 'Coordination-heavy technical work connected to engineered building systems and project execution.', href: '', linkLabel: '' },
-  { organization: 'Amsted Rail', focus: 'Manufacturing', summary: 'Industrial experience shaped by reliability, process awareness, and heavy-equipment operating constraints.', href: '', linkLabel: '' },
-  { organization: 'Military service', focus: 'Leadership & execution', summary: 'Leadership, accountability, careful preparation, and clear communication under real operating constraints.', href: 'military/', linkLabel: 'Explore my military background' }
+  { organization: 'Boeing', logo: 'boeing.png', logoDark: false, focus: 'Aerospace engineering', summary: 'Experience in aerospace engineering environments where documentation, reliability, and cross-functional coordination matter.', href: '', linkLabel: '' },
+  { organization: 'Bastian Solutions', logo: 'assets/logos/bastian-solutions.webp', logoDark: false, focus: 'Industrial automation', summary: 'Automation-minded engineering, system integration, and practical industrial problem solving.', href: '', linkLabel: '' },
+  { organization: 'Wiegmann Associates', logo: 'assets/logos/wiegmann-associates.svg', logoDark: true, focus: 'Engineered building systems', summary: 'Coordination-heavy technical work connected to engineered building systems and project execution.', href: '', linkLabel: '' },
+  { organization: 'Amsted Rail', logo: 'assets/logos/amsted-rail.png', logoDark: false, focus: 'Manufacturing', summary: 'Industrial experience shaped by reliability, process awareness, and heavy-equipment operating constraints.', href: '', linkLabel: '' },
+  { organization: 'Military service', logo: '', logoDark: false, focus: 'Leadership & execution', summary: 'Leadership, accountability, careful preparation, and clear communication under real operating constraints.', href: 'military/', linkLabel: 'Explore my military background' }
 ];
 
 export const projects = [
