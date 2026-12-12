@@ -60,6 +60,26 @@
                 "glob": "google*.html",
                 "input": ".",
                 "output": "/"
+              },
+              {
+                "glob": "favicon.ico",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "favicon-32x32.png",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "favicon-16x16.png",
+                "input": ".",
+                "output": "/"
+              },
+              {
+                "glob": "apple-touch-icon.png",
+                "input": ".",
+                "output": "/"
               }
             ],
             "outputPath": "dist/portfolio"
